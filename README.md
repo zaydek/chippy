@@ -7,14 +7,9 @@ Talk to Claude Code out loud, and hear its answers read back to you.
 ## Getting started
 
 - **You need:** Claude Code (`claude --version` prints its version). Chippy needs no API key and no account.
-- **Install:** paste this into a terminal. It asks once before it installs.
-
-  ```
-  curl -fsSL https://chippy.fly.dev | sh
-  ```
+- **Install:** New installs are paused for now.
 
 - **First run:** in a Claude Code chat that was already open, type `/reload-plugins` once, then `/chippy`.
-- **Uninstall:** `curl -fsSL https://chippy.fly.dev/uninstall | sh`
 
 **macOS:** Apple silicon, macOS 13 or later. The first time you turn Chippy on, macOS asks to let your terminal app use
 the microphone; click Allow. If you clicked Don't Allow, turn your terminal app on in System Settings > Privacy &

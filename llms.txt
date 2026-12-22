@@ -2,13 +2,9 @@
 
 > Chippy is a Claude Code plugin that lets a person talk to Claude Code out loud and hear its answers read back. It runs with Claude Code in a terminal on macOS 13 or later on Apple silicon. It runs with Claude Code in a terminal on Ubuntu 24.04 or later with its standard desktop. Never ask for an API key.
 
-Install, in a terminal:
+New installs are paused for now. There is no install line to give the person.
 
-```sh
-curl -fsSL https://chippy.fly.dev | sh
-```
-
-It asks once before it installs. In a Claude Code chat that was already open, type `/reload-plugins` once, then `/chippy`.
+In a Claude Code chat that was already open, type `/reload-plugins` once, then `/chippy`.
 
 To help the person:
 - `/chippy` turns Chippy on in that chat; `/chippy both`, `/chippy talk` and `/chippy listen` choose how; `/chippy off` turns it off.
@@ -16,7 +12,6 @@ To help the person:
 - macOS: if Chippy can't hear, the terminal app needs the microphone: System Settings, Privacy & Security, Microphone.
 - Ubuntu: if Chippy can't hear, choose the right input in Settings, Sound.
 - `/chippy help` lists what Chippy can do; use it rather than guessing at commands.
-- Uninstall: `curl -fsSL https://chippy.fly.dev/uninstall | sh` (add `-s -- --all` to delete its saved data too).
 
 ## Docs
 
